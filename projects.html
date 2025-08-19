@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Elena Trifunoska - Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" xintegrity="sha512-papX6jZC6ZbhPZVtK6rZq7RY0NJ6giUqE6v7E7oxD0CMx7Z0nYgA5gA8X/Hb0khj0E5pYk+V0N4a+o3Ef/njlQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="script.js" defer></script>
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'dark-mode') {
+                document.body.classList.add('dark-mode');
+            }
+        })();
+    </script>
+</head>
+<body>
+    <canvas id="background-canvas"></canvas>
+
+    <nav class="navbar">
+    	<a href="index.html"><img src="images/home.svg" class="nav-icon"> Home</a>
+    	<a href="competitions.html"><img src="images/trophy.svg" class="nav-icon"> Competitions</a>
+    	<a href="projects.html"><img src="images/projects.svg" class="nav-icon"> Projects</a>
+    	<a href="skills.html"><img src="images/skills.svg" class="nav-icon"> Skills</a>
+    	<a href="volunteering.html"><img src="images/volunteering.svg" class="nav-icon"> Volunteering</a>
+	<button id="theme-toggle">🌙 Dark Mode</button>
+    </nav>
+
+
+    <header>
+        <h1>My Projects & Research</h1>
+    </header>
+
+    <section class="page-section">
+    
+    <div class="cards-container">
+      <!-- Card 1 -->
+      <div class="card scroll-animate">
+        <h3>Research Paper: 'Биокомпјутери и ДНК програмирање'</h3>
+        <p>Co-author, 2025</p>
+        <div class="card-details">
+          <p>I co-authored a research paper on the fascinating topic of biocomputers and DNA programming. This project allowed me to explore the intersection of biology and computer science.</p>
+          <p><strong>Skills used:</strong> Research, scientific writing, collaboration</p>
+        </div>
+        <button class="read-more">Read More</button>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card scroll-animate">
+        <h3>Erasmus+ Project 'Digitally United'</h3>
+        <p>Brebu, Romania – Dec 2024</p>
+        <div class="card-details">
+          <p>Participated in this project focused on AI and Digital Tools. It was an enriching experience that enhanced my understanding of technology's role in society.</p>
+          <p><strong>Skills used:</strong> AI tooling, teamwork, programming</p>
+        </div>
+        <button class="read-more">Read More</button>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card scroll-animate">
+        <h3>Erasmus+ Youth Exchange ‘The Art Of Games’</h3>
+        <p>Gdynia, Poland – 2025</p>
+        <div class="card-details">
+          <p>This exchange focused on game design and collaboration. I learned creative problem-solving and worked with a diverse international team.</p>
+          <p><strong>Skills used:</strong> Creativity, project management, teamwork</p>
+        </div>
+        <button class="read-more">Read More</button>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card scroll-animate">
+        <h3>Kode With Klossy – Data Science Camp Project</h3>
+        <p>2025</p>
+        <div class="card-details">
+          <p>This project focused on data analysis and visualization. I used SQL and Tableau to analyze vehicle emissions and renewable energy data.</p>
+          <p><strong>Skills used:</strong> SQL, Tableau, data visualization, data analysis</p>
+        </div>
+        <button class="read-more">Read More</button>
+      </div>
+    </div>
+
+    </section>
+
+</body>
+</html>

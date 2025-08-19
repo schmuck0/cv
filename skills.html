@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Elena Trifunoska - Skills</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" xintegrity="sha512-papX6jZC6ZbhPZVtK6rZq7RY0NJ6giUqE6v7E7oxD0CMx7Z0nYgA5gA8X/Hb0khj0E5pYk+V0N4a+o3Ef/njlQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="script.js" defer></script>
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'dark-mode') {
+                document.body.classList.add('dark-mode');
+            }
+        })();
+    </script>
+</head>
+<body>
+    <canvas id="background-canvas"></canvas>
+
+    <nav class="navbar">
+    	<a href="index.html"><img src="images/home.svg" class="nav-icon"> Home</a>
+    	<a href="competitions.html"><img src="images/trophy.svg" class="nav-icon"> Competitions</a>
+    	<a href="projects.html"><img src="images/projects.svg" class="nav-icon"> Projects</a>
+    	<a href="skills.html"><img src="images/skills.svg" class="nav-icon"> Skills</a>
+    	<a href="volunteering.html"><img src="images/volunteering.svg" class="nav-icon"> Volunteering</a>
+	<button id="theme-toggle">🌙 Dark Mode</button>
+    </nav>
+
+
+    <header>
+        <h1>My Skills</h1>
+    </header>
+
+    <section class="page-section">
+    <ul class="scroll-animate">
+        <li>Programming: C++ (preferred), Python (basic)</li>
+        <li>Data Visualization & Databases: Tableau, SQL</li>
+        <li>Languages: English (Fluent), German (A2–B1)</li>
+        <li>Microsoft Office: Word, Excel, PowerPoint</li>
+        <li>Design tools: Adobe Photoshop, Illustrator (basic)</li>
+        <li>Other skills: Teamwork, Problem-solving, Public speaking</li>
+    </ul>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Elena Trifunoska - Competitions</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" xintegrity="sha512-papX6jZC6ZbhPZVtK6rZq7RY0NJ6giUqE6v7E7oxD0CMx7Z0nYgA5gA8X/Hb0khj0E5pYk+V0N4a+o3Ef/njlQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="script.js" defer></script>
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'dark-mode') {
+                document.body.classList.add('dark-mode');
+            }
+        })();
+    </script>
+</head>
+<body>
+    <canvas id="background-canvas"></canvas>
+
+    <nav class="navbar">
+    	<a href="index.html"><img src="images/home.svg" class="nav-icon"> Home</a>
+    	<a href="competitions.html"><img src="images/trophy.svg" class="nav-icon"> Competitions</a>
+    	<a href="projects.html"><img src="images/projects.svg" class="nav-icon"> Projects</a>
+    	<a href="skills.html"><img src="images/skills.svg" class="nav-icon"> Skills</a>
+    	<a href="volunteering.html"><img src="images/volunteering.svg" class="nav-icon"> Volunteering</a>
+	<button id="theme-toggle">🌙 Dark Mode</button>
+    </nav>
+
+
+    <header>
+        <h1>My Competitions & Olympiads</h1>
+    </header>
+
+    <section class="page-section">
+    
+    <div class="cards-container">
+        <div class="card scroll-animate">
+            <h3>European Girls’ Olympiad in Informatics (EGOI 2025)</h3>
+            <p>Bonn, Germany – July 2025</p>
+        </div>
+        <div class="card scroll-animate">
+            <h3>Balkan Physics Olympiad – Honorable Mention</h3>
+            <p>Montenegro – 2024</p>
+        </div>
+        <div class="card scroll-animate">
+            <h3>National Physics Tournaments</h3>
+            <p>Multiple participations 2021–2024</p>
+        </div>
+        <div class="card scroll-animate">
+            <h3>National Mathematics Competitions</h3>
+            <p>Multiple participations 2015–2024</p>
+        </div>
+        <div class="card scroll-animate">
+            <h3>National Programming Competitions (C++)</h3>
+            <p>Multiple participations 2022–2025</p>
+        </div>
+        <div class="card scroll-animate">
+            <h3>National Biology Competitions</h3>
+            <p>Multiple participations 2021–2022</p>
+        </div>
+    </div>
+
+    </section>
+
+</body>
+</html>
